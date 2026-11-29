@@ -1,0 +1,121 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #03203D;
+    color: white;
+    overflow-x: hidden;
+    background-image:
+        radial-gradient(ellipse 70% 38% at 50% -5%, rgba(235, 47, 51, 0.28), transparent 65%),
+        radial-gradient(ellipse 45% 30% at 85% 15%, rgba(235, 47, 51, 0.14), transparent 60%),
+        radial-gradient(rgba(139, 169, 194, 0.12) 1px, transparent 1px);
+    background-size: 100% 100%, 100% 100%, 28px 28px;
+}
+
+.mono-lavel {
+    font-family: 'JetBrains Mono', monospace;
+}
+
+.rtext{
+    color: #EB2F33;
+}
+
+.btext{
+    color: #8BA9C2;
+}
+
+.dimtext{
+    color:#9db4c8;
+}
+
+.sec {
+    padding: 85px 0;
+    border-bottom: 1px solid rgba(139, 169, 194, 0.16);
+}
+
+.judul {
+    font-size: 64px;
+    font-weight: 800;
+    letter-spacing: -2px;
+    line-height: 1.08;
+}
+
+.desc {
+    max-width: 650px;
+    font-size: 17px;
+}
+
+.judulv2 {
+    font-size: 38px;
+    font-weight: 700;
+    letter-spacing: -1px;
+    margin-bottom: 6px;
+}
+
+.subtitle {
+    color: #8BA9C2;
+    font-size: 16px;
+    max-width: 600px;
+}
+
+.text {
+    color: #d4e0ec;
+    font-size: 15.5px;
+    line-height: 1.8;
+}
+
+.card {
+    background: rgba(96, 130, 158, 0.14);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(139, 169, 194, 0.28);
+    border-radius: 8px;
+    color: white;
+    transition: 0.25s;
+}
+
+.card:not(.quotecard):not(.locpict):not(.unicard):hover {
+    border-color: #8BA9C2;
+    background: rgba(96, 130, 158, 0.22);
+}
+
+.photo {
+    position: relative;
+    display: inline-block;
+}
+
+.photo::before{
+    content: "";
+    position: absolute;
+    inset: -18px;
+    background: radial-gradient(circle, rgba(235, 47, 51, 0.42) 0%, rgba(235, 47, 51, 0.14) 50%, transparent 72%);
+    border-radius: 12px;
+    z-index: 0;
+}
+
+.photo img {
+    position: relative;
+    z-index: 1;
+    width: 310px;
+    height: 310px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 2px solid rgba(235, 47, 51, 0.5);
+}
+
+.rline{
+    width: 48px;
+    height: 48px;
+    background: #EB2F33;
+    border-radius: 2px;
+}
+
+.quotecard {
+    background: linear-gradient(135deg, #60829E 0%, #4b6c88 100%);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: 8px;
+    box-shadow: 0 14px 35px rgba(2, 16, 32, 0.4);
+}
+
