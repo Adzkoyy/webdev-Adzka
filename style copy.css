@@ -1,0 +1,319 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #03203D;
+    color: white;
+    overflow-x: hidden;
+}
+
+.mono-label {
+    font-family: 'JetBrains Mono', monospace;
+}
+
+.rtext {
+    color: #EB2F33;
+}
+
+.btext {
+    color: #8BA9C2;
+}
+
+.dimtext {
+    color: #9db4c8;
+}
+
+.sec {
+    padding: 85px 0;
+    border-bottom: 1px solid rgba(139, 169, 194, 0.16);
+}
+
+.judul {
+    font-size: 64px;
+    font-weight: 800;
+    letter-spacing: -2px;
+    line-height: 1.08;
+}
+
+.desc {
+    max-width: 650px;
+    font-size: 17px;
+}
+
+.judulv2 {
+    font-size: 38px;
+    font-weight: 700;
+    letter-spacing: -1px;
+    margin-bottom: 6px;
+}
+
+.subtitle {
+    color: #8BA9C2;
+    font-size: 16px;
+    max-width: 600px;
+}
+
+.text {
+    color: #d4e0ec;
+    font-size: 15.5px;
+    line-height: 1.8;
+}
+
+.card {
+    background: rgba(96, 130, 158, 0.14);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(139, 169, 194, 0.28);
+    border-radius: 8px;
+    color: white;
+}
+
+.photo {
+    position: relative;
+    display: inline-block;
+}
+
+.photo::before {
+    content: "";
+    position: absolute;
+    inset: -18px;
+    background: radial-gradient(circle, rgba(235, 47, 51, 0.42) 0%, rgba(235, 47, 51, 0.14) 50%, transparent 72%);
+    border-radius: 12px;
+    z-index: 0;
+}
+
+.photo img {
+    position: relative;
+    z-index: 1;
+    width: 310px;
+    height: 310px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 2px solid rgba(235, 47, 51, 0.5);
+}
+
+.rline {
+    width: 48px;
+    height: 4px;
+    background: #EB2F33;
+    border-radius: 2px;
+}
+
+.quotecard {
+    background: linear-gradient(135deg, #60829E 0%, #4b6c88 100%);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: 8px;
+    box-shadow: 0 14px 35px rgba(2, 16, 32, 0.4);
+}
+
+.quotelabel {
+    color: #e6f0f8;
+    font-weight: 800;
+}
+
+.quotetext {
+    font-size: 32px;
+    letter-spacing: -1px;
+    line-height: 1.25;
+}
+
+.locpict {
+    position: relative;
+    border-radius: 8px;
+    overflow: hidden;
+    min-height: 440px;
+    border: 1px solid rgba(139, 169, 194, 0.28);
+    background-color: #03203D;
+}
+
+.locpict .card-img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 0;
+}
+
+.locpict::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(3, 32, 61, 0.58) 0%, rgba(3, 32, 61, 0.38) 38%, rgba(3, 32, 61, 0.92) 100%);
+    z-index: 1;
+}
+
+.locpict .card-img-overlay {
+    position: relative;
+    z-index: 2;
+    min-height: 440px;
+}
+
+.locbox {
+    background: rgba(3, 32, 61, 0.78);
+    backdrop-filter: blur(14px);
+    border: 1px solid rgba(139, 169, 194, 0.3);
+    border-radius: 6px;
+}
+
+.darkpill {
+    background: rgba(3, 32, 61, 0.82);
+    backdrop-filter: blur(8px);
+}
+
+.reddor {
+    width: 9px;
+    height: 9px;
+    background: #EB2F33;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.skillcard {
+    overflow: hidden;
+}
+
+.skillimg {
+    width: 100%;
+    height: 225px;
+    overflow: hidden;
+    border-bottom: 1px solid rgba(139, 169, 194, 0.28);
+}
+
+.skillimg .card-img-top {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 0;
+}
+
+.cardrow {
+    flex-direction: row;
+    align-items: center;
+    gap: 24px;
+}
+
+.card-img-start.achievimg {
+    width: 33%;
+    min-width: 280px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 6px;
+    flex-shrink: 0;
+}
+
+.uniimg {
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.badgeoutl {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    font-weight: 500;
+    border-radius: 6px;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.badgeoutl.temaferrari {
+    color: white;
+    background: rgba(235, 47, 51, 0.16);
+    border: 1px solid rgba(235, 47, 51, 0.48);
+    padding: 6px 12px;
+}
+
+.badgeoutl.temainfo {
+    color: #d9e8f5;
+    background: rgba(96, 130, 158, 0.24);
+    border: 1px solid rgba(139, 169, 194, 0.28);
+    padding: 5px 10px;
+}
+
+.redbtn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #EB2F33;
+    color: white;
+    font-size: 14.5px;
+    font-weight: 600;
+    padding: 10px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    border: 1px solid #EB2F33;
+}
+
+.socbtn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(96, 130, 158, 0.14);
+    border: 1px solid rgba(139, 169, 194, 0.28);
+    color: white;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 10px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.unihead {
+    background: rgba(3, 32, 61, 0.35);
+    border-bottom: 1px solid rgba(139, 169, 194, 0.28);
+    padding: 8px;
+}
+
+.unitabs {
+    gap: 8px;
+}
+
+.unitabs .nav-link {
+    color: #d4e0ec;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 12px 16px;
+    border-radius: 6px;
+}
+
+.unitabs .nav-link.active {
+    background: #EB2F33;
+    color: white;
+    border: 1px solid rgba(235, 47, 51, 0.45);
+}
+
+.footer {
+    border-top: 1px solid rgba(139, 169, 194, 0.2);
+}
+
+@media (max-width: 768px) {
+    .judul {
+        font-size: 42px;
+    }
+    .judulv2 {
+        font-size: 30px;
+    }
+    .quotetext {
+        font-size: 24px;
+    }
+    .photo img {
+        width: 230px;
+        height: 230px;
+    }
+    .cardrow {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .card-img-start.achievimg {
+        width: 100%;
+        min-width: 0;
+    }
+    .unitabs {
+        flex-direction: column;
+    }
+}
