@@ -192,3 +192,112 @@ body {
 .skillcard {
     overflow: hidden;
 }
+
+.skillimg {
+    width: 100%;
+    height: 225px;
+    overflow: hidden;
+    border-bottom: 1px solid rgba(139, 169, 194, 0.28);
+}
+
+.skillimg .card-img-top {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 0;
+    transition: transform 0.35s;
+}
+
+.skillcard:hover .skillimg .card-img-top{
+    transform: scale(1.05);
+}
+
+.cardrow {
+    flex-direction: row;
+    align-items: center;
+    gap: 24px;
+}
+
+.card-img-start.achievimg {
+    width: 33%;
+    min-width: 280px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 6px;
+    flex-shrink: 0;
+}
+
+.uniimg {
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.badgeoutl {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    font-weight: 500;
+    border-radius: 6px;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.badgeoutl.temaferrari {
+    color: white;
+    background: rgba(235, 47, 51, 0.16);
+    border: 1px solid rgba(235, 47, 51, 0.48);
+    padding: 6px 12px;
+}
+
+.badgeoutl.temainfo {
+    color: #d9e8f5;
+    background: rgba(96, 130, 158, 0.24);
+    border: 1px solid rgba(139, 169, 194, 0.28);
+    padding: 5px 10px;
+}
+
+.redbtn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #EB2F33;
+    color: white;
+    font-size: 14.5px;
+    font-weight: 600;
+    padding: 10px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    border: 1px solid #EB2F33;
+    transition: 0.2s;
+}
+
+.redbtn:hover {
+    background: #ff474b;
+    border-color: #ff474b;
+    color: white;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 20px rgba(235, 47, 51, 0.45);
+}
+
+.socbtn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(96, 130, 158, 0.14);
+    border: 1px solid rgba(139, 169, 194, 0.28);
+    color: white;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 10px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.socbtn:hover {
+    border-color: #8BA9C2;
+    background: rgba(96, 130, 158, 0.24);
+    color: white;
+}
