@@ -301,3 +301,33 @@ body {
     background: rgba(96, 130, 158, 0.24);
     color: white;
 }
+
+.unihead {
+    background: rgba(3, 32, 61, 0.35);
+    border-bottom: 1px solid rgba(139, 169, 194, 0.28);
+    padding: 8px;
+}
+
+.unitabs {
+    gap: 8px;
+}
+
+.unitabs .nav-link {
+    color: #d4e0ec;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 12px 16px;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+.unitabs .nav-link:hover {
+    color: white;
+    background: rgba(139, 169, 194, 0.16);
+}
+
+.unitabs .nav-link.active {
+    background: #EB2F33;
+    color: white;
+    box-shadow: 1px solid rgba(235, 47, 51, 0.45);
+}
