@@ -14,7 +14,7 @@ body {
     background-size: 100% 100%, 100% 100%, 28px 28px;
 }
 
-.mono-lavel {
+.mono-label {
     font-family: 'JetBrains Mono', monospace;
 }
 
@@ -106,7 +106,7 @@ body {
 
 .rline{
     width: 48px;
-    height: 48px;
+    height: 4px;
     background: #EB2F33;
     border-radius: 2px;
 }
@@ -329,7 +329,7 @@ body {
 .unitabs .nav-link.active {
     background: #EB2F33;
     color: white;
-    box-shadow: 1px solid rgba(235, 47, 51, 0.45);
+    border: 1px solid rgba(235, 47, 51, 0.45);
 }
 
 .footer {
